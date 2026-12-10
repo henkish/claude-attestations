@@ -18,3 +18,4 @@
 {"seq":18,"t":"2026-12-10T21:22:23Z","kind":"monitor-start","sev":"info","prev":"d9bc4ea7e50e10e126442d6156fb7b8718ec544ff0e8390df5ed8194474fe9ea"}
 {"seq":19,"t":"2026-12-10T21:27:23Z","kind":"verified","sev":"info","prev":"31698e5f77be2aa639437a2c1273b207fab5750fa992c6e1cab7404e8411a800"}
 {"seq":20,"t":"2026-12-10T21:29:47Z","kind":"deploy","sev":"info","prev":"f1d91192eff2ffba46434694060b5b332314121e497bded06199f569c4c4461f"}
+{"seq":21,"t":"2026-12-10T21:46:14Z","kind":"capture","sev":"warn","prev":"af5f1b859fec2e389919de944ceaf200da4ab7d27bde61098e96157b347c7763"}

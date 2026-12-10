@@ -6,3 +6,7 @@
 {"seq":6,"t":"2026-12-10T12:09:14Z","kind":"verified","sev":"info","prev":"52b8f70f8dae391ac41a61807fe1a506f6862b229ad06d1832c55a994ce533f7"}
 {"seq":7,"t":"2026-12-10T12:21:43Z","kind":"container-shell","sev":"warn","prev":"d4bae992b28939a683eb26c08dd8a1ee2937fd0e5427937eb6a9a7cc19040efb"}
 {"seq":8,"t":"2026-12-10T12:21:54Z","kind":"restart","sev":"info","prev":"88333f6c276fc3900585bbaecfebd4099ac2361ad12887af81b433a9d123ebd7"}
+{"seq":9,"t":"2026-12-10T20:31:44Z","kind":"root","sev":"info","prev":"74f8ba561f69c0735f6f21a61e7e815c116fee4ec30132d2a901edab625645c2"}
+{"seq":10,"t":"2026-12-10T20:31:47Z","kind":"capture","sev":"warn","prev":"62503adf6c6130b076b8d3f65869c79c9fe8b5fc96c047450489a79c730f7725"}
+{"seq":11,"t":"2026-12-10T20:31:47Z","kind":"restart","sev":"info","prev":"7598cc7e8dfda857caeaaf6034c21ba537a13c1dfe8893b52d14095e9fdc227a"}
+{"seq":12,"t":"2026-12-10T20:31:50Z","kind":"container-shell","sev":"warn","prev":"10feb2f9490ae55c4d85eed39a959e74eaf8f6d8e1d72d4f125de241cdd22bf1"}

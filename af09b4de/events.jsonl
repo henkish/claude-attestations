@@ -22,3 +22,5 @@
 {"seq":22,"t":"2026-12-10T21:51:42Z","kind":"deploy","sev":"info","prev":"be3b46330682b5b704d7590b04a8a84c9df9befe0014b0836bc739710651b8d9"}
 {"seq":23,"t":"2026-12-10T21:56:57Z","kind":"capture","sev":"warn","prev":"6af06a85aa19b7910f35fb9bffca9ecc0960c959d68e93753cbf0afd90defbab"}
 {"seq":24,"t":"2026-12-10T22:08:16Z","kind":"root","sev":"warn","prev":"edfd104ef4732b01510eeb2ee677d83ea63286c99a286166c830109e1fe4c7de"}
+{"seq":25,"t":"2026-12-10T22:08:42Z","kind":"capture","sev":"warn","prev":"5fd59ef1d4259604506af5448103d6ebe085de83d969da2ac6a02d393d95c4bf"}
+{"seq":26,"t":"2026-12-10T22:08:57Z","kind":"deploy","sev":"info","prev":"cfdfa9ff645ef759b50e437d1bfa1af402b65ca49087226ced7f4e984e54addf"}

@@ -33,3 +33,4 @@
 {"seq":33,"t":"2026-12-10T22:33:05Z","kind":"deploy","sev":"info","prev":"e446bcc09ffb4898c820c9ae8bbafabb70b57c17f6365df410df55a49efa33d9"}
 {"seq":34,"t":"2026-12-10T22:44:28Z","kind":"root","sev":"warn","prev":"812b742b9807394ff1c3e8a9080b46aa0790ef8e2ea996acce54691a2b0de023"}
 {"seq":35,"t":"2026-12-10T22:46:58Z","kind":"deploy","sev":"info","prev":"b3a81094b5fe56ec467e4bc89e6db365a58c477bfcaf2ead9c807a555196a187"}
+{"seq":36,"t":"2026-12-10T23:15:17Z","kind":"unverified","sev":"warn","prev":"500a76272a89bac7fad4efbaf6da3f8b65435d287027101ff9fe1cc33ee388b2"}

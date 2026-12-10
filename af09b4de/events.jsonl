@@ -1,2 +1,6 @@
 {"seq":1,"t":"2026-12-10T11:54:14Z","kind":"monitor-start","sev":"info","prev":"0000000000000000000000000000000000000000000000000000000000000000"}
 {"seq":2,"t":"2026-12-10T11:54:14Z","kind":"unverified","sev":"warn","prev":"398cfb95dc00600ac03c48f4d79306ca612741022fbbc02223415356d65a1d54"}
+{"seq":3,"t":"2026-12-10T11:59:14Z","kind":"verified","sev":"info","prev":"8cb13133ed9ad0aca6566424d9a925fc38a2faef3214c1384c387711c5c8f153"}
+{"seq":4,"t":"2026-12-10T12:03:33Z","kind":"deploy","sev":"info","prev":"9d277b247f6965317ac487ec19d27a6402d7ad01632b278a250f8c97e41de60f"}
+{"seq":5,"t":"2026-12-10T12:04:14Z","kind":"unverified","sev":"info","prev":"952dbde6626cbae400e78b4ebe1ba5b784d4bd1d71c7b948baf84ba904620869"}
+{"seq":6,"t":"2026-12-10T12:09:14Z","kind":"verified","sev":"info","prev":"52b8f70f8dae391ac41a61807fe1a506f6862b229ad06d1832c55a994ce533f7"}

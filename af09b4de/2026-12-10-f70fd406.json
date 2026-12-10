@@ -1,0 +1,19 @@
+{
+  "release": "2026-12-10-f70fd406",
+  "date": "2026-12-10T08:53:38.033Z",
+  "commit": "6abce11dcf4f253e0723e2e62fa1897207485da9",
+  "manifestHash": "f70fd4068179a5bf2aa745a91dc2057678fbbe8bc9592479b1bb7d518465b25f",
+  "sections": {
+    "code": "307dd56b872b4e07438596411b4e39ef5c9e3d4b98a8840120ba1c7d33e45791",
+    "audit": "faad8de6f1a5df643b365e3637b5b2ee722de66df80200bfefc0857dd76dfc45",
+    "units": "aefd819867c28652ae5b200e195e546ba607a7b0a77a93ba0659bf9d9ec0e768",
+    "rpProcess": "4988022ff78ca7ca0722b36d912267d1479b8e02014c70934116bdbdc9286838",
+    "router": "f6adce9fcb4ee8b4a5b763d7f835be0680029e3e59145f3c8d1756fef75942b1",
+    "routerProcs": "16b755e2ab755bb2bde5365d4d0b8e5a15cde0d83343baeb6d4165e2883a4d3c",
+    "routerConfig": "cf7c067a09eab88d7b54381042cc90e6b084d7567141f4d2b3c051d2a8e27773",
+    "docker": "77b4932321ffbb0527d74266b9a02b8ce661ab5870e1710ccc9dcfd92c4e9f28",
+    "caddy": "708723bb3d04f9c9870c51c15411cac9eeadcdd769852f05c458db093a7f4f5c",
+    "journald": "895ab71900c59a29cd1bec5debdc45e650c0452bbea7cc518faad98e1f6f03cc"
+  },
+  "verdict": "pass"
+}

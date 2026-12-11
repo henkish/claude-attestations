@@ -37,3 +37,4 @@
 {"seq":37,"t":"2026-12-10T23:16:58Z","kind":"restart","sev":"info","prev":"b0fcea8b86edcc770bf9bd82f09649c2afc84850b8793250f967703d907a6126"}
 {"seq":38,"t":"2026-12-10T23:17:08Z","kind":"deploy","sev":"info","prev":"34f300b99dfee4c00950fbab158685ef12f803e31d40eeb6c26954f3949bf178"}
 {"seq":39,"t":"2026-12-10T23:30:17Z","kind":"verified","sev":"info","prev":"8f6899d628fcb9a4522626adc2a8ffadb31b1d451a2717f9c7c70547936d3b8c"}
+{"seq":40,"t":"2026-12-11T05:50:22Z","kind":"unverified","sev":"warn","prev":"d09212920d6ebb5c6a74f411fbbe5b2494bd65eb7f61451d83aa06c0b97e5962"}

@@ -53,3 +53,6 @@
 {"seq":53,"t":"2026-12-11T06:57:08Z","kind":"restart","sev":"info","prev":"f97b66133fbbc20d9be6f25e3f1455d788719332ba28cbb3190712cf4a3d9aae"}
 {"seq":54,"t":"2026-12-11T06:57:08Z","kind":"capture","sev":"warn","prev":"e66923ca044ce8c66503c69ac87c36d6a41cf3b4d6ce130b95ad041bbc64974f"}
 {"seq":55,"t":"2026-12-11T07:02:21Z","kind":"verified","sev":"info","prev":"fdbe03134ffbbfc42bcedb2f7e234c0d59a548ac0c706fe0886d0e205fbc9ccc"}
+{"seq":56,"t":"2026-12-11T07:19:12Z","kind":"root","sev":"warn","prev":"648bd84199d1e61e644e3c4733020fe4a4a4a94efacd3e4042441708c71e693c"}
+{"seq":57,"t":"2026-12-11T07:19:35Z","kind":"monitor-start","sev":"info","prev":"e5eb0a1b8ce54a31d0d8b29852b79d4256ce5c673cd6f2adaad6fb304ce9c022"}
+{"seq":58,"t":"2026-12-11T07:19:36Z","kind":"unverified","sev":"warn","prev":"578cea25bed2faed7687097a6e7e51cf9573c902b221f0cb13a480097ad492e7"}

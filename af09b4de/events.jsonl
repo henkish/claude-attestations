@@ -47,3 +47,5 @@
 {"seq":47,"t":"2026-12-11T06:38:14Z","kind":"deploy","sev":"info","prev":"bafc02a758d951b74c0ce49b77aad2d7d383bb5a24c08b0193cc4ee5d483017c"}
 {"seq":48,"t":"2026-12-11T06:45:22Z","kind":"verified","sev":"info","prev":"04d007d65ac0ebe54439b2a3d677a3825bcca2d45972f0d5de786929f1e81e52"}
 {"seq":49,"t":"2026-12-11T06:50:23Z","kind":"unverified","sev":"info","prev":"008f36957955eade4a079e2c630c05cebcb38ad5d82ef18fb7f294052ddf07ac"}
+{"seq":50,"t":"2026-12-11T06:52:19Z","kind":"root","sev":"warn","prev":"0b705da297d6a3ba1b5fab4a19891a4d736f7387e337bae5a78c9fe086a147b7"}
+{"seq":51,"t":"2026-12-11T06:52:21Z","kind":"monitor-start","sev":"info","prev":"422238d32bf98154e5e7675ec3ca55bcdff7462669a2deb64a6ce5154a9fa6c1"}

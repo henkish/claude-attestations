@@ -153,3 +153,7 @@
 {"seq":153,"t":"2026-12-13T10:52:51Z","kind":"deploy","sev":"info","prev":"4199ef55e4cd77f1b8192d95cf78ffe0a5a97eba1426d85eaebd7d0694c9ea34"}
 {"seq":154,"t":"2026-12-13T10:52:51Z","kind":"restart","sev":"info","prev":"b014ca681972ff0e567a1e05ab2e3b750853acbffb1ff549168a534f0e27f787"}
 {"seq":155,"t":"2026-12-13T10:52:48Z","kind":"bpf","sev":"warn","prev":"43998bc0c60712f19c74c117805ed1564a2ac14b491786b47beb929da5a0465f"}
+{"seq":156,"t":"2026-12-13T10:57:52Z","kind":"unverified","sev":"info","prev":"6d5931573df000b8ce9a65107d7c3f2e4709aa44818fc4e412f988cb3bb0ec2d"}
+{"seq":157,"t":"2026-12-13T11:04:10Z","kind":"deploy","sev":"info","prev":"adb482f03d0e367c008c802ef78bdcbb5429cab454dfddf178a874563815cd3e"}
+{"seq":158,"t":"2026-12-13T11:07:52Z","kind":"verified","sev":"info","prev":"fd1a7eb16c9dbfbfd400af06d55fd822153d457a2b1d041406e3d1073934e2d4"}
+{"seq":159,"t":"2026-12-13T11:12:53Z","kind":"unverified","sev":"info","prev":"598c1f64c9fbc86808769142692e2ee9b1d0b41bd7022662fc57268df29fbab3"}

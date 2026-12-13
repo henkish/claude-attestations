@@ -157,3 +157,5 @@
 {"seq":157,"t":"2026-12-13T11:04:10Z","kind":"deploy","sev":"info","prev":"adb482f03d0e367c008c802ef78bdcbb5429cab454dfddf178a874563815cd3e"}
 {"seq":158,"t":"2026-12-13T11:07:52Z","kind":"verified","sev":"info","prev":"fd1a7eb16c9dbfbfd400af06d55fd822153d457a2b1d041406e3d1073934e2d4"}
 {"seq":159,"t":"2026-12-13T11:12:53Z","kind":"unverified","sev":"info","prev":"598c1f64c9fbc86808769142692e2ee9b1d0b41bd7022662fc57268df29fbab3"}
+{"seq":160,"t":"2026-12-13T11:24:43Z","kind":"deploy","sev":"info","prev":"7aef2872aa6ca53c6b3b9db5057db7739aeddd520cb795becf62eb24fa22455c"}
+{"seq":161,"t":"2026-12-13T11:27:54Z","kind":"verified","sev":"info","prev":"8c209240766063f9cd944cbf1f168f42d925f49741ff0e4aa0ceb49834065fbb"}

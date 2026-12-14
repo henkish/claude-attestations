@@ -184,3 +184,4 @@
 {"seq":184,"t":"2026-12-14T22:48:40Z","kind":"monitor-start","sev":"info","prev":"cd0b707ebe429203cfc14f8643e3189cca455e3f0e317d76e434531dd846791a"}
 {"seq":185,"t":"2026-12-14T22:48:40Z","kind":"deploy","sev":"info","prev":"3b04c8d23c05fdaec885052187efd9d03afc9839d50ff6117e5e724378f8bbda"}
 {"seq":186,"t":"2026-12-14T22:48:40Z","kind":"restart","sev":"info","prev":"8f659eaf43a94170fe9153086dc79723b0b138c3c2d91d55bb7085022f770ea4"}
+{"seq":187,"t":"2026-12-14T22:48:37Z","kind":"bpf","sev":"warn","prev":"5095395ef161f83843746ed455e70dcd8ab7ad1a146ea1c8055aa7ba4c6df22a"}

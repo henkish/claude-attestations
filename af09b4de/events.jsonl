@@ -196,3 +196,5 @@
 {"seq":196,"t":"2026-12-17T13:57:57Z","kind":"restart","sev":"info","prev":"131557d25656aaf48d32b748999a969af1f91f04f706791ca9b8ab5f11d270a3"}
 {"seq":197,"t":"2026-12-17T14:24:24Z","kind":"restart","sev":"info","prev":"c09b83d17d574d0433be6bd2f9c1595d1902f9b557f6dc4459b272e1347af022"}
 {"seq":198,"t":"2026-12-17T15:47:35Z","kind":"restart","sev":"info","prev":"cb128a028531b77b0c074cb403ed545d768ee93528e4c37172a00e8d002f82df"}
+{"seq":199,"t":"2026-12-17T22:27:26Z","kind":"restart","sev":"info","prev":"c2bc9b35a1c9a1ed2cefd13d0f9771f7e21cf04e590ca569650d1fadc812d936"}
+{"seq":200,"t":"2026-12-17T22:28:17Z","kind":"deploy","sev":"info","prev":"fe1ff0682d187a08922500af90b0fb47493317a052dedb25eb4cfa534bc6febd"}

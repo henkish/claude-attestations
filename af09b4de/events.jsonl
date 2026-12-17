@@ -194,3 +194,4 @@
 {"seq":194,"t":"2026-12-15T20:59:33Z","kind":"kmodule","sev":"warn","prev":"cf103e6272ecbceec33bcfdf6a9e523b105b15909e616ab9ef9efdf8ceb2279f"}
 {"seq":195,"t":"2026-12-16T20:36:52Z","kind":"restart","sev":"info","prev":"7b37c7a7a15b39ea893fd496411484fa16cdeab22cf3f1f3ee2e1d4ec3228580"}
 {"seq":196,"t":"2026-12-17T13:57:57Z","kind":"restart","sev":"info","prev":"131557d25656aaf48d32b748999a969af1f91f04f706791ca9b8ab5f11d270a3"}
+{"seq":197,"t":"2026-12-17T14:24:24Z","kind":"restart","sev":"info","prev":"c09b83d17d574d0433be6bd2f9c1595d1902f9b557f6dc4459b272e1347af022"}

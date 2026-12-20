@@ -208,3 +208,6 @@
 {"seq":208,"t":"2026-12-20T08:32:26Z","kind":"bpf","sev":"warn","prev":"b2d7faeb4bb97f7137c25613e759f8e6b8ad160d5a2693c05f594964796f171b"}
 {"seq":209,"t":"2026-12-20T08:34:12Z","kind":"kmodule","sev":"warn","prev":"41aa939323dd8c37299d5a7a635d77061eab45a60fc1794e212ec3f84b4ec96b"}
 {"seq":210,"t":"2026-12-20T08:37:30Z","kind":"unverified","sev":"info","prev":"eb4fc2b0d45de34707d8a88388a7d3962d3a7c3cc20e0f77e39bb21d30d0608d"}
+{"seq":211,"t":"2026-12-20T09:27:48Z","kind":"deploy","sev":"info","prev":"6ea1f3b4153efef5c9ea93d19cf8583676dff4e8bf6ded00df7ccf6bcd56e2a5"}
+{"seq":212,"t":"2026-12-20T09:32:34Z","kind":"verified","sev":"info","prev":"db82422ff45d2257e2b939df25ec1d9dcb36144b851bb15bd27c5ff525841925"}
+{"seq":213,"t":"2026-12-20T09:39:37Z","kind":"deploy","sev":"info","prev":"8acc7d5f6ab3f326a5ec3fc9441d81c2c11995ad218d4db6d2ab0e926111f769"}

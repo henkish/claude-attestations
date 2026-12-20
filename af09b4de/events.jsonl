@@ -206,3 +206,4 @@
 {"seq":206,"t":"2026-12-20T08:32:29Z","kind":"deploy","sev":"info","prev":"fb08910a00e99a73cd7a93383abb5e19142ba5e6e55eaeada068d6bb1272cc5c"}
 {"seq":207,"t":"2026-12-20T08:32:29Z","kind":"restart","sev":"info","prev":"99e717a009ac17407ab49be4d96741661b9fb6a8a261c1b16e8b21e5eba11d08"}
 {"seq":208,"t":"2026-12-20T08:32:26Z","kind":"bpf","sev":"warn","prev":"b2d7faeb4bb97f7137c25613e759f8e6b8ad160d5a2693c05f594964796f171b"}
+{"seq":209,"t":"2026-12-20T08:34:12Z","kind":"kmodule","sev":"warn","prev":"41aa939323dd8c37299d5a7a635d77061eab45a60fc1794e212ec3f84b4ec96b"}

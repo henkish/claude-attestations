@@ -205,3 +205,4 @@
 {"seq":205,"t":"2026-12-20T08:32:30Z","kind":"monitor-start","sev":"info","prev":"6381587b9a9bc5e24353cd10335be1a0fe3e5cfdf5e82099a5bd8a26bce0d5c6"}
 {"seq":206,"t":"2026-12-20T08:32:29Z","kind":"deploy","sev":"info","prev":"fb08910a00e99a73cd7a93383abb5e19142ba5e6e55eaeada068d6bb1272cc5c"}
 {"seq":207,"t":"2026-12-20T08:32:29Z","kind":"restart","sev":"info","prev":"99e717a009ac17407ab49be4d96741661b9fb6a8a261c1b16e8b21e5eba11d08"}
+{"seq":208,"t":"2026-12-20T08:32:26Z","kind":"bpf","sev":"warn","prev":"b2d7faeb4bb97f7137c25613e759f8e6b8ad160d5a2693c05f594964796f171b"}

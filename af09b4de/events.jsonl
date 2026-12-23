@@ -235,3 +235,4 @@
 {"seq":235,"t":"2026-12-23T07:32:53Z","kind":"deploy","sev":"info","prev":"d27fdbc1cd50778b9b8539b145b415575e844e784607859e3fe530455c0755bf"}
 {"seq":236,"t":"2026-12-23T15:12:47Z","kind":"restart","sev":"info","prev":"f13715fa238c28f55a1b7acc774dd6caee7a1c2574c2caa6838a5342249491ae"}
 {"seq":237,"t":"2026-12-23T15:14:35Z","kind":"deploy","sev":"info","prev":"36d57d4f57b4195a77cd946d6e4cac234b9f87cb977320d05b070e24763d057f"}
+{"seq":238,"t":"2026-12-23T18:21:22Z","kind":"unverified","sev":"warn","prev":"925d35c7d74127a732d86998fd9986e036385d2b9315ca8a010c5533a6e85abc"}

@@ -244,3 +244,6 @@
 {"seq":244,"t":"2026-12-25T06:02:49Z","kind":"deploy","sev":"info","prev":"5f8bea1a6901d9fe8606fb236bd4d1351024f8452acf1c6fdfab3c4f14cd1113"}
 {"seq":245,"t":"2026-12-25T06:02:49Z","kind":"watch-off","sev":"warn","prev":"2b12587238baec253e2406783444d337c3caeb62f6d3593c4a451bb79c81f5f1"}
 {"seq":246,"t":"2026-12-25T06:02:49Z","kind":"bpf","sev":"warn","prev":"8b0bc1efc4a95f7320af4dc7922839b1b3cc77204928074b64dcb95aaf6780ac"}
+{"seq":247,"t":"2026-12-25T06:03:07Z","kind":"monitor-start","sev":"info","prev":"9f40ac985a55d8e699b0282c4a4b9aa3329bf84e90d5abd0d5032efe21ef8c64"}
+{"seq":248,"t":"2026-12-25T06:03:07Z","kind":"watch-on","sev":"info","prev":"dbb030f74c3473c16a0f5c5d7cd79c0678f84e9f3ad2e761ae0ba8368b5e04dc"}
+{"seq":249,"t":"2026-12-25T06:03:07Z","kind":"unverified","sev":"warn","prev":"4bf356c283f28b183401390fd416058a59c0b7c60e817d5be6e7ce630e371c62"}

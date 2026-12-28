@@ -1,0 +1,23 @@
+{
+  "release": "2026-12-28-68d64196",
+  "date": "2026-12-28T00:25:42.687Z",
+  "commit": "b1a41335e864264ab29905366004ef0db764ab20",
+  "manifestHash": "68d6419612f55e0c01d3659e4779467bd0811eced0666d53edad856bfb888239",
+  "sections": {
+    "code": "25c6709ab093ad60e6365c9a5087eb06674511a7427295ec65383effe17bec9d",
+    "audit": "90216dda0ea8353c5d9e2b99149950937cf258426a9fdb625442c22f1f230088",
+    "units": "96042f38ea99443df81d40f6ac638c59e8eed0470208986159a5d359b7b900c5",
+    "rpProcess": "d47e636840166d8d9b55f5ea01bfc18447906a7dcb9d2272ffdeb55f3d3ffc5a",
+    "router": "f0396c9913cb05dc1fe06b57804cb6fb7cb3f8fc9a5fcede30472745d36e4b58",
+    "routerProcs": "16b755e2ab755bb2bde5365d4d0b8e5a15cde0d83343baeb6d4165e2883a4d3c",
+    "routerConfig": "7ad9ced70541efcb8cef5abce9b96ca57ce2fdc6dfd425ab13fd3493d90182d1",
+    "gateway": "85000c78acf25c2f2d95dc2b2f671c594c5a6fae3a27fed544aeca2153c0dfa5",
+    "embedder": "b80b45fb272335dc71c3f3813a93f1b5ba30760573f759fd534698a3aef3c00c",
+    "docker": "ccc4a4feb00161cc6718c7150e6f7b0a719bda57bb221393a97598754ee63e10",
+    "caddy": "cbe3b2900b91a49abb6188e86aca65638e4010b447b41c1d87bb678de4df3c31",
+    "journald": "895ab71900c59a29cd1bec5debdc45e650c0452bbea7cc518faad98e1f6f03cc",
+    "monitor": "dd991680f24602d869cd71868543bced7fda14bd7028481ec9249244b7dacab3",
+    "basalt": "d98de943d36e119636aed6492914f9a02a5489f816dfb2c3f7d325c4c7be2c1f"
+  },
+  "verdict": "open-findings"
+}

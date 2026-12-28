@@ -260,3 +260,5 @@
 {"seq":260,"t":"2026-12-27T00:14:59Z","kind":"deploy","sev":"info","prev":"84e014e49f10071d9e394bae7adc250b80ac7f01ddae1657caeac909d5ab55c9"}
 {"seq":261,"t":"2026-12-27T00:33:43Z","kind":"deploy","sev":"info","prev":"dfc880cd04ffbb05d2c92b20083f422297b90ec43e112ab843b70a5c8c26cc06"}
 {"seq":262,"t":"2026-12-27T23:47:06Z","kind":"container-shell","sev":"warn","prev":"fbc0710351d7b2b46c888c819b67c6aede0b549c8db7a4b268c8348c4da4135e"}
+{"seq":263,"t":"2026-12-28T00:25:41Z","kind":"deploy","sev":"info","prev":"725a674d18564bbb82be796252899f3844fe5eed12a5bf2c3032b32b399d9006"}
+{"seq":264,"t":"2026-12-28T00:28:25Z","kind":"root","sev":"info","prev":"47f67dcb3b7bc52190a06b3be955a0e730de324a041f9984f6b9461471f4e614"}

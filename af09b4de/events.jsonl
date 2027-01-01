@@ -276,3 +276,6 @@
 {"seq":276,"t":"2026-12-30T06:32:25Z","kind":"deploy","sev":"info","prev":"ef1f00bf14a3c4f236253a4747c676253201f44522f6ea251ead2efe58fd32de"}
 {"seq":277,"t":"2026-12-30T22:38:26Z","kind":"deploy","sev":"info","prev":"154e9beb8618cd823dabc54dd812edbd54c4ff501688cdd426e806fb8f3df2d0"}
 {"seq":278,"t":"2026-12-31T06:55:38Z","kind":"kmodule","sev":"warn","prev":"98909ac8c3a15cbac34f11442917dece739247d20fbaa65644248c99d1ca9c37"}
+{"seq":279,"t":"2027-01-01T12:13:58Z","kind":"monitor-start","sev":"info","prev":"321454b0c922cbda2b174a49c1aa2b7b1205c2a24f19f8cd58e09303a01ed6e0"}
+{"seq":280,"t":"2027-01-01T12:13:57Z","kind":"deploy","sev":"info","prev":"717334ba2f287228aba656c25950e071ab9759c679f15344bbac3502b2370fc9"}
+{"seq":281,"t":"2027-01-01T12:13:57Z","kind":"restart","sev":"info","prev":"1bc27963cf07edc1dc6b128af5c07d9cdf074188519646b85cae2b595001254f"}

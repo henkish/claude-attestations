@@ -279,3 +279,4 @@
 {"seq":279,"t":"2027-01-01T12:13:58Z","kind":"monitor-start","sev":"info","prev":"321454b0c922cbda2b174a49c1aa2b7b1205c2a24f19f8cd58e09303a01ed6e0"}
 {"seq":280,"t":"2027-01-01T12:13:57Z","kind":"deploy","sev":"info","prev":"717334ba2f287228aba656c25950e071ab9759c679f15344bbac3502b2370fc9"}
 {"seq":281,"t":"2027-01-01T12:13:57Z","kind":"restart","sev":"info","prev":"1bc27963cf07edc1dc6b128af5c07d9cdf074188519646b85cae2b595001254f"}
+{"seq":282,"t":"2027-01-01T12:13:52Z","kind":"bpf","sev":"warn","prev":"5ff632479fa75e5e84a142e98a1b58d26c543aaf674fff7c934a240e609705d5"}

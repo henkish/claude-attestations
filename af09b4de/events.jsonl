@@ -281,3 +281,4 @@
 {"seq":281,"t":"2027-01-01T12:13:57Z","kind":"restart","sev":"info","prev":"1bc27963cf07edc1dc6b128af5c07d9cdf074188519646b85cae2b595001254f"}
 {"seq":282,"t":"2027-01-01T12:13:52Z","kind":"bpf","sev":"warn","prev":"5ff632479fa75e5e84a142e98a1b58d26c543aaf674fff7c934a240e609705d5"}
 {"seq":283,"t":"2027-01-01T12:18:58Z","kind":"unverified","sev":"info","prev":"a1257c6b96786f038523ff806b2cea4cb97e2a93e340207b732d3c3e08422cd9"}
+{"seq":284,"t":"2027-01-01T12:53:19Z","kind":"kmodule","sev":"warn","prev":"05e5f64c3637d03fe61034c03d084b56f0979a8c64f2cc70bfd3053c0fed4cc6"}
